@@ -1,4 +1,4 @@
-# Sumo Kitchen Staffing Optimizer
+# Sumo Restaurant Staffing Optimizer
 
 Live App: https://sumo-staffing-optimizer.streamlit.app
 
